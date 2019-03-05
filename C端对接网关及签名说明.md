@@ -7,11 +7,11 @@ C端人员登入管理台，依次打开
 网关接口 -> 接口管理 -> 接口详情
 普通接口信息  
 
-![2-1](/img/2-1.png)  
+![2-1](https://github.com/deathearth/wormhole/blob/master/img/2-1.png)  
 
 回调接口信息  
 
-![2-2](/img/2-2.png)  
+![2-2](https://github.com/deathearth/wormhole/blob/master/img/2-2.png)  
 
 接口地址，就是可以调用的请求地址了。
 需要注意的几个方面
@@ -23,7 +23,7 @@ C端人员登入管理台，依次打开
 6. 接口的类型是普通，还是回调。请求地址url是不一样的
 
 如果不知道怎样请求，可以从接口列表点击测试，进入如下页面
-![2-3](/img/2-3.png)
+![2-3](https://github.com/deathearth/wormhole/blob/master/img/2-3.png)
 按照这个配置信息去调用。类似模拟postman请求调用
 
 ## 二、参数的三种传递形式说明:
